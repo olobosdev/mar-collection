@@ -9,6 +9,7 @@ Incluye además una sección con las 15 **Borderless Classic Comic** de *Marvel 
 - Imagen, edición, número, precio **Card Kingdom** (normal) y enlaces a Moxfield, Card Kingdom y Scryfall.
 - Check "la tengo / no la tengo", barra de progreso y valor de lo que tienes, de lo que te falta y del set completo.
 - Filtros (tengo / faltan, origen, color), buscador y orden por número, nombre o precio.
+- **Exportar faltantes** en formato de texto para Moxfield (`1 Nombre (SET) número`, con `*F*` para las foil), por sección, para copiar o descargar como .txt.
 - Modo oscuro automático.
 - Guardado local en el dispositivo y uso sin conexión (se instala en el iPhone como app).
 - Sincronización opcional en la nube con un **Gist privado** de GitHub, más exportar/importar JSON.

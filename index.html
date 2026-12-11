@@ -192,6 +192,16 @@
   .dlg h2 { margin: 0; font-size: 18px; }
   .dlg p { margin: 0; font-size: 14px; color: var(--muted); }
   .dlg label { font-size: 13px; font-weight: 600; display: grid; gap: 4px; }
+  .dlg textarea {
+    width: 100%; min-height: 220px; resize: vertical; border-radius: 10px; border: 1px solid var(--line);
+    background: var(--bg); padding: 10px; font: 13px/1.45 ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .dlg textarea { white-space: pre; overflow-x: auto; }
+  #moxScope { justify-self: start; }
+  #moxScope button { font-size: 12px; padding: 6px 8px; white-space: nowrap; }
+  .dlg .check { display: flex; align-items: center; gap: 8px; font-weight: 500; }
+  .dlg .check input { width: 18px; height: 18px; }
+  .export-btn { margin-left: auto; height: 34px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); padding: 0 12px; font-size: 13px; font-weight: 600; cursor: pointer; }
   .dlg input[type=password], .dlg input[type=text] { height: 40px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); padding: 0 10px; font-size: 16px; }
   .dlg .actions { display: flex; gap: 8px; flex-wrap: wrap; }
   .btn { height: 38px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface-2); padding: 0 14px; cursor: pointer; font-weight: 600; }
@@ -240,6 +250,7 @@
         <button data-v="owned" aria-pressed="false">Tengo</button>
         <button data-v="missing" aria-pressed="false">Faltan</button>
       </div>
+      <button class="export-btn" id="moxBtn" type="button" title="Copiar la lista de faltantes para importarla en Moxfield">Exportar faltantes</button>
       <div class="seg" id="fOrigin">
         <button data-v="all" aria-pressed="true">Todas</button>
         <button data-v="spm" aria-pressed="false">Spider-Man</button>
@@ -299,6 +310,28 @@
     <div class="hr"></div>
     <p class="small" id="pricesInfo"></p>
     <div class="actions"><button class="btn" value="close">Cerrar</button></div>
+  </form>
+</dialog>
+
+<!-- Diálogo de exportación a Moxfield -->
+<dialog id="moxDlg">
+  <form method="dialog" class="dlg">
+    <h2>Faltantes para Moxfield</h2>
+    <p>Copia el texto y pégalo en Moxfield: en un mazo o lista nueva con <strong>Bulk Edit</strong>, o en tu colección con <strong>Import</strong>.</p>
+    <div class="seg" id="moxScope">
+      <button type="button" data-v="all" aria-pressed="true">Todas</button>
+      <button type="button" data-v="spm" aria-pressed="false">Spider-Man</button>
+      <button type="button" data-v="msh" aria-pressed="false">Super Heroes</button>
+      <button type="button" data-v="classic" aria-pressed="false">Cómic</button>
+    </div>
+    <label class="check"><input type="checkbox" id="moxFoil" checked> Marcar como foil (*F*) las cartas que solo existen en foil</label>
+    <textarea id="moxText" readonly spellcheck="false" aria-label="Lista para Moxfield"></textarea>
+    <p class="small" id="moxInfo"></p>
+    <div class="actions">
+      <button class="btn primary" type="button" id="moxCopy">Copiar</button>
+      <button class="btn" type="button" id="moxDownload">Descargar .txt</button>
+      <button class="btn" value="close">Cerrar</button>
+    </div>
   </form>
 </dialog>
 
@@ -769,6 +802,50 @@ $('#unlink').addEventListener('click', () => {
   sync = { token: '', gistId: '', lastSync: 0 }; store.del(CONFIG.syncKey);
   $('#tokenInput').value = ''; $('#gistInput').value = '';
   refreshSyncBadge(); updateSyncInfo(); toast('Nube desvinculada');
+});
+
+/* ---------- Exportar faltantes a Moxfield ----------
+   Formato de importación de Moxfield: "1 Nombre (SET) número", con " *F*" para foil. */
+let moxScope = 'all';
+function moxfieldLines() {
+  const foil = $('#moxFoil').checked;
+  return cards
+    .filter((c) => !isOwned(keyOf(c)) && (moxScope === 'all' || origin(c) === moxScope))
+    .sort((a, b) => SECTIONS.findIndex((x) => x.key === origin(a)) - SECTIONS.findIndex((x) => x.key === origin(b)) || parseInt(a.num) - parseInt(b.num))
+    .map((c) => ({ c, line: `1 ${c.name} (${setOf(c).toUpperCase()}) ${c.num}${foil && isFoilOnly(c) ? ' *F*' : ''}` }));
+}
+function renderMox() {
+  const rows = moxfieldLines();
+  $('#moxText').value = rows.map((r) => r.line).join('\n');
+  const value = rows.reduce((s, r) => s + (priceOf(r.c) || 0), 0);
+  $('#moxInfo').textContent = rows.length
+    ? `${rows.length} carta${rows.length === 1 ? '' : 's'} · valor aproximado ${usd(value)}`
+    : '¡No te falta ninguna en esta selección!';
+  $('#moxCopy').disabled = $('#moxDownload').disabled = !rows.length;
+}
+$('#moxBtn').addEventListener('click', () => { renderMox(); $('#moxDlg').showModal(); });
+$('#moxScope').addEventListener('click', (e) => {
+  const b = e.target.closest('button'); if (!b) return;
+  $$('button', $('#moxScope')).forEach((x) => x.setAttribute('aria-pressed', x === b));
+  moxScope = b.dataset.v; renderMox();
+});
+$('#moxFoil').addEventListener('change', renderMox);
+$('#moxCopy').addEventListener('click', async () => {
+  const text = $('#moxText').value;
+  try { await navigator.clipboard.writeText(text); }
+  catch {
+    const ta = $('#moxText'); ta.focus(); ta.select(); ta.setSelectionRange(0, text.length);
+    try { document.execCommand('copy'); } catch {}
+  }
+  const btn = $('#moxCopy'); btn.textContent = '✓ Copiado';
+  setTimeout(() => (btn.textContent = 'Copiar'), 1800);
+});
+$('#moxDownload').addEventListener('click', () => {
+  const blob = new Blob([$('#moxText').value + '\n'], { type: 'text/plain' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = `faltantes-${moxScope}-${new Date().toISOString().slice(0, 10)}.txt`;
+  a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 });
 
 /* ---------- Exportar / importar ---------- */
