@@ -2,7 +2,7 @@
  "meta": {
   "set": "MAR",
   "source": "cardkingdom",
-  "updatedAt": "2026-12-17T16:30:08+00:00",
+  "updatedAt": "2026-12-18T16:13:17+00:00",
   "count": 115,
   "withCardKingdomPrice": 115
  },
@@ -24,7 +24,7 @@
    "imageLarge": "https://cards.scryfall.io/large/front/e/c/ec191a2f-12b1-438b-b2fe-f88fb82d9b87.jpg?1783905392",
    "scryfallUrl": "https://scryfall.com/card/mar/1/comeuppance?utm_source=api",
    "tcgPrice": 4.55,
-   "ckPrice": 5.99,
+   "ckPrice": 6.49,
    "ckUrl": "https://www.cardkingdom.com/mtg/marvel-eternal-legal/comeuppance"
   },
   {
@@ -104,7 +104,7 @@
    "imageLarge": "https://cards.scryfall.io/large/front/2/b/2bb8ede7-ca50-4df8-aa30-f1b14520163f.jpg?1783905391",
    "scryfallUrl": "https://scryfall.com/card/mar/5/reprieve?utm_source=api",
    "tcgPrice": 3.05,
-   "ckPrice": 3.99,
+   "ckPrice": 4.49,
    "ckUrl": "https://www.cardkingdom.com/mtg/marvel-eternal-legal/reprieve"
   },
   {
@@ -284,7 +284,7 @@
    "imageLarge": "https://cards.scryfall.io/large/front/3/b/3b4d51b9-f99e-4253-83d7-4dc6ef9bbe41.jpg?1783905387",
    "scryfallUrl": "https://scryfall.com/card/mar/14/rite-of-replication?utm_source=api",
    "tcgPrice": 3.47,
-   "ckPrice": 4.49,
+   "ckPrice": 4.99,
    "ckUrl": "https://www.cardkingdom.com/mtg/marvel-eternal-legal/rite-of-replication"
   },
   {
@@ -363,8 +363,8 @@
    "image": "https://cards.scryfall.io/normal/front/8/2/82d69044-8d8c-4ae3-853e-de180f4706ca.jpg?1783905388",
    "imageLarge": "https://cards.scryfall.io/large/front/8/2/82d69044-8d8c-4ae3-853e-de180f4706ca.jpg?1783905388",
    "scryfallUrl": "https://scryfall.com/card/mar/18/infernal-grasp?utm_source=api",
-   "tcgPrice": 4.87,
-   "ckPrice": 5.99,
+   "tcgPrice": 4.88,
+   "ckPrice": 6.49,
    "ckUrl": "https://www.cardkingdom.com/mtg/marvel-eternal-legal/infernal-grasp"
   },
   {
@@ -1530,7 +1530,7 @@
    "imageLarge": "https://cards.scryfall.io/large/front/6/6/66fe10bb-9f05-400b-a8b7-6d6affe8c0f8.jpg?1783903311",
    "scryfallUrl": "https://scryfall.com/card/mar/76/defense-of-the-heart?utm_source=api",
    "tcgPrice": 8.65,
-   "ckPrice": 11.99,
+   "ckPrice": 12.99,
    "ckUrl": "https://www.cardkingdom.com/mtg/marvel-eternal-legal/defense-of-the-heart"
   },
   {
@@ -1983,7 +1983,7 @@
    "imageLarge": "https://cards.scryfall.io/large/front/e/3/e37487e4-c553-4495-a839-6a96209eaaa1.jpg?1783903303",
    "scryfallUrl": "https://scryfall.com/card/mar/98/horn-of-greed?utm_source=api",
    "tcgPrice": 7.11,
-   "ckPrice": 8.99,
+   "ckPrice": 9.49,
    "ckUrl": "https://www.cardkingdom.com/mtg/marvel-eternal-legal/horn-of-greed"
   },
   {
@@ -2057,7 +2057,7 @@
    "image": "https://cards.scryfall.io/normal/front/b/5/b51282a9-1132-4c93-a216-148d1e7bb007.jpg?1783902843",
    "imageLarge": "https://cards.scryfall.io/large/front/b/5/b51282a9-1132-4c93-a216-148d1e7bb007.jpg?1783902843",
    "scryfallUrl": "https://scryfall.com/card/msh/388/jennifer-walters-the-sensational-she-hulk?utm_source=api",
-   "tcgPrice": 41.32,
+   "tcgPrice": 41.18,
    "ckPrice": 39.99,
    "ckUrl": "https://www.cardkingdom.com/mtg/marvel-super-heroes-variants/jennifer-walters-0388-borderless-foil"
   },
@@ -2080,7 +2080,7 @@
    "image": "https://cards.scryfall.io/normal/front/8/9/89f7008c-762b-45c3-8ddb-d02ce1b37ebc.jpg?1783902839",
    "imageLarge": "https://cards.scryfall.io/large/front/8/9/89f7008c-762b-45c3-8ddb-d02ce1b37ebc.jpg?1783902839",
    "scryfallUrl": "https://scryfall.com/card/msh/389/nick-fury-agent-of-shield?utm_source=api",
-   "tcgPrice": 29.21,
+   "tcgPrice": 29.37,
    "ckPrice": 32.99,
    "ckUrl": "https://www.cardkingdom.com/mtg/marvel-super-heroes-variants/nick-fury-agent-of-shield-0389-borderless-foil"
   },
@@ -2120,7 +2120,7 @@
    "image": "https://cards.scryfall.io/normal/front/4/7/47016620-48c7-42b2-9bef-8e2f8fc0786e.jpg?1783902839",
    "imageLarge": "https://cards.scryfall.io/large/front/4/7/47016620-48c7-42b2-9bef-8e2f8fc0786e.jpg?1783902839",
    "scryfallUrl": "https://scryfall.com/card/msh/391/namor-the-sub-mariner?utm_source=api",
-   "tcgPrice": 40.79,
+   "tcgPrice": 40.9,
    "ckPrice": 44.99,
    "ckUrl": "https://www.cardkingdom.com/mtg/marvel-super-heroes-variants/namor-the-sub-mariner-0391-borderless-foil"
   },
@@ -2140,7 +2140,7 @@
    "image": "https://cards.scryfall.io/normal/front/8/1/81eaf2ee-edeb-4026-81bb-8766ffa61f0d.jpg?1783902843",
    "imageLarge": "https://cards.scryfall.io/large/front/8/1/81eaf2ee-edeb-4026-81bb-8766ffa61f0d.jpg?1783902843",
    "scryfallUrl": "https://scryfall.com/card/msh/392/tony-stark-the-invincible-iron-man?utm_source=api",
-   "tcgPrice": 61.87,
+   "tcgPrice": 61.72,
    "ckPrice": 69.99,
    "ckUrl": "https://www.cardkingdom.com/mtg/marvel-super-heroes-variants/tony-stark-0392-borderless-foil"
   },
@@ -2159,7 +2159,7 @@
    "image": "https://cards.scryfall.io/normal/front/8/e/8e3c4b2a-4ef7-41ea-a4b5-b0cc942a9889.jpg?1783902838",
    "imageLarge": "https://cards.scryfall.io/large/front/8/e/8e3c4b2a-4ef7-41ea-a4b5-b0cc942a9889.jpg?1783902838",
    "scryfallUrl": "https://scryfall.com/card/msh/393/black-widow-super-spy?utm_source=api",
-   "tcgPrice": 21.72,
+   "tcgPrice": 21.55,
    "ckPrice": 19.99,
    "ckUrl": "https://www.cardkingdom.com/mtg/marvel-super-heroes-variants/black-widow-super-spy-0393-borderless-foil"
   },
@@ -2178,7 +2178,7 @@
    "image": "https://cards.scryfall.io/normal/front/0/6/06255e9e-5395-41ed-ad89-1e7b2b5478d3.jpg?1783902838",
    "imageLarge": "https://cards.scryfall.io/large/front/0/6/06255e9e-5395-41ed-ad89-1e7b2b5478d3.jpg?1783902838",
    "scryfallUrl": "https://scryfall.com/card/msh/394/doctor-doom?utm_source=api",
-   "tcgPrice": 179.13,
+   "tcgPrice": 179.9,
    "ckPrice": 179.99,
    "ckUrl": "https://www.cardkingdom.com/mtg/marvel-super-heroes-variants/doctor-doom-0394-borderless-foil"
   },
@@ -2197,7 +2197,7 @@
    "image": "https://cards.scryfall.io/normal/front/0/c/0c58b938-f856-4828-9d75-2e4db4547df7.jpg?1783902837",
    "imageLarge": "https://cards.scryfall.io/large/front/0/c/0c58b938-f856-4828-9d75-2e4db4547df7.jpg?1783902837",
    "scryfallUrl": "https://scryfall.com/card/msh/395/elektra-daughter-of-the-hand?utm_source=api",
-   "tcgPrice": 20.22,
+   "tcgPrice": 20.08,
    "ckPrice": 22.99,
    "ckUrl": "https://www.cardkingdom.com/mtg/marvel-super-heroes-variants/elektra-daughter-of-the-hand-0395-borderless-foil"
   },
@@ -2216,7 +2216,7 @@
    "image": "https://cards.scryfall.io/normal/front/b/3/b367d034-ae08-4b08-b090-39a6d4f79dc2.jpg?1783902836",
    "imageLarge": "https://cards.scryfall.io/large/front/b/3/b367d034-ae08-4b08-b090-39a6d4f79dc2.jpg?1783902836",
    "scryfallUrl": "https://scryfall.com/card/msh/396/shang-chi-master-of-kung-fu?utm_source=api",
-   "tcgPrice": 77.51,
+   "tcgPrice": 76.66,
    "ckPrice": 94.99,
    "ckUrl": "https://www.cardkingdom.com/mtg/marvel-super-heroes-variants/shang-chi-master-of-kung-fu-0396-borderless-foil"
   },
@@ -2236,7 +2236,7 @@
    "image": "https://cards.scryfall.io/normal/front/1/5/15850911-bfeb-4e9e-aec9-34a22faac896.jpg?1783902837",
    "imageLarge": "https://cards.scryfall.io/large/front/1/5/15850911-bfeb-4e9e-aec9-34a22faac896.jpg?1783902837",
    "scryfallUrl": "https://scryfall.com/card/msh/397/the-astonishing-ant-man?utm_source=api",
-   "tcgPrice": 39.67,
+   "tcgPrice": 39.6,
    "ckPrice": 39.99,
    "ckUrl": "https://www.cardkingdom.com/mtg/marvel-super-heroes-variants/the-astonishing-ant-man-0397-borderless-foil"
   },
@@ -2256,7 +2256,7 @@
    "image": "https://cards.scryfall.io/normal/front/2/1/21610bae-7e18-42fe-8cdc-dacbf7f9c07f.jpg?1783902836",
    "imageLarge": "https://cards.scryfall.io/large/front/2/1/21610bae-7e18-42fe-8cdc-dacbf7f9c07f.jpg?1783902836",
    "scryfallUrl": "https://scryfall.com/card/msh/398/daredevil-man-without-fear?utm_source=api",
-   "tcgPrice": 31.9,
+   "tcgPrice": 31.88,
    "ckPrice": 34.99,
    "ckUrl": "https://www.cardkingdom.com/mtg/marvel-super-heroes-variants/daredevil-man-without-fear-0398-borderless-foil"
   },
@@ -2276,7 +2276,7 @@
    "image": "https://cards.scryfall.io/normal/front/d/1/d1d8391c-dacc-4f21-a40e-5ca53a787f0d.jpg?1783902841",
    "imageLarge": "https://cards.scryfall.io/large/front/d/1/d1d8391c-dacc-4f21-a40e-5ca53a787f0d.jpg?1783902841",
    "scryfallUrl": "https://scryfall.com/card/msh/399/king-tchalla-black-panther-hope-enduring?utm_source=api",
-   "tcgPrice": 44.64,
+   "tcgPrice": 44.27,
    "ckPrice": 49.99,
    "ckUrl": "https://www.cardkingdom.com/mtg/marvel-super-heroes-variants/king-tchalla-0399-borderless-foil"
   },
@@ -2299,7 +2299,7 @@
    "image": "https://cards.scryfall.io/normal/front/c/2/c2cdcd6d-15ee-46be-b90e-b0f5d2c5de87.jpg?1783902835",
    "imageLarge": "https://cards.scryfall.io/large/front/c/2/c2cdcd6d-15ee-46be-b90e-b0f5d2c5de87.jpg?1783902835",
    "scryfallUrl": "https://scryfall.com/card/msh/400/thanos-the-mad-titan?utm_source=api",
-   "tcgPrice": 147.95,
+   "tcgPrice": 147.96,
    "ckPrice": 159.99,
    "ckUrl": "https://www.cardkingdom.com/mtg/marvel-super-heroes-variants/thanos-the-mad-titan-0400-borderless-foil"
   },
